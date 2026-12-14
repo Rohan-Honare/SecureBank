@@ -1,0 +1,3 @@
+package com.securebank.entity;
+
+public enum NotificationType { TRANSACTION_SUCCESS, TRANSACTION_FAILED, FRAUD_ALERT, BENEFICIARY_ADDED, ACCOUNT_STATUS, ANNOUNCEMENT }
