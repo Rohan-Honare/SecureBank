@@ -1,5 +1,4 @@
 package com.securebank.fraud;
-`
 import com.securebank.entity.*;
 import com.securebank.fraud.rules.*;
 import org.junit.jupiter.api.Test;
